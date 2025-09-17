@@ -1,0 +1,17 @@
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\bin\Debug\net8.0-windows\WinFormsAulaPOO.exe
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\bin\Debug\net8.0-windows\WinFormsAulaPOO.deps.json
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\bin\Debug\net8.0-windows\WinFormsAulaPOO.runtimeconfig.json
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\bin\Debug\net8.0-windows\WinFormsAulaPOO.dll
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\bin\Debug\net8.0-windows\WinFormsAulaPOO.pdb
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\obj\Debug\net8.0-windows\WinFormsAulaPOO.Form1.resources
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\obj\Debug\net8.0-windows\WinFormsAulaPOO.csproj.GenerateResource.cache
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\obj\Debug\net8.0-windows\WinFormsAulaPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\obj\Debug\net8.0-windows\WinFormsAulaPOO.AssemblyInfoInputs.cache
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\obj\Debug\net8.0-windows\WinFormsAulaPOO.AssemblyInfo.cs
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\obj\Debug\net8.0-windows\WinFormsAulaPOO.csproj.CoreCompileInputs.cache
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\obj\Debug\net8.0-windows\WinFormsAulaPOO.sourcelink.json
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\obj\Debug\net8.0-windows\WinFormsAulaPOO.dll
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\obj\Debug\net8.0-windows\refint\WinFormsAulaPOO.dll
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\obj\Debug\net8.0-windows\WinFormsAulaPOO.pdb
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\obj\Debug\net8.0-windows\WinFormsAulaPOO.genruntimeconfig.cache
+C:\Users\fabri\source\repos\WinFormsAulaPOO\WinFormsAulaPOO\obj\Debug\net8.0-windows\ref\WinFormsAulaPOO.dll
